@@ -1,1 +1,2 @@
 git review 1
+sm commit 1
